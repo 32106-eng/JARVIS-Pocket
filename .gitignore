@@ -1,0 +1,33 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+*.apk
+*.aab
+*.ap_
+output-metadata.json
+
+# Signing - never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
